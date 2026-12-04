@@ -1,0 +1,30 @@
+Darwinbox — Internal Knowledge Base
+====================================
+
+ABOUT
+Darwinbox is an enterprise-grade HR technology platform founded in 2015 by
+three IIT graduates — Chaitanya Peddi, Jayant Paleti, and Rohit Chennamaneni.
+Its headquarters are located in Hyderabad, India. The company builds a unified
+HRMS covering recruitment, onboarding, payroll, leave management, performance
+reviews, and employee engagement.
+
+GROWTH
+By 2024, Darwinbox reported serving more than 850 enterprise customers across
+90 countries. In 2023 the company raised a $140 million funding round led by
+Partners Group, bringing its total valuation to over $1 billion, making it
+India's first HR-tech unicorn.
+
+PRODUCTS
+The core product is the Darwinbox HRMS. It also offers a mobile app for iOS
+and Android, an employee-engagement module called Pulse, and a payroll engine
+that supports compliance rules for more than 20 countries.
+
+INTERNAL POLICIES
+Internal travel between Darwinbox offices is approved through the HR portal.
+Every business-trip request must include a cost estimate and the approving
+manager's sign-off. Meal reimbursements are capped at 800 INR per day.
+
+NOTE ON SCOPE
+This knowledge-base document describes HR technology, HRMS features, and
+company history. It does not describe medical advice, legal advice, or
+space travel.
