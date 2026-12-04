@@ -1,11 +1,20 @@
 # 🔍 Zero-Hallucination Webpage & Doc Q&A
-
+ 
 A Q&A app that answers questions from a webpage or document you provide, shows
 the **source text** behind each answer, and replies **"Not found in the provided
 source."** when retrieval can't support an answer.
-
+ 
 Built for the Darwinbox FDE1 take-home (Challenge #6).
-
+ 
+---
+ 
+## 🔗 Links
+ 
+| | |
+|---|---|
+| **Live app** | https://zero-hallucination-app-8ihvv3qnv34objfvxspsiu.streamlit.app/ |
+| **Demo recording (2 min)** | https://drive.google.com/file/d/1fpn7ZtG1Xmp1aI-338cPMN0c2ze_9qQC/view?usp=sharing |
+ 
 ---
 
 
